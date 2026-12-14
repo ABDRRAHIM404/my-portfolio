@@ -134,3 +134,7 @@ All LinkedIn references in the portfolio and the included HTML CV use https://ww
 ## Movocco live link + DevSquad (December 2026)
 
 Movocco now links to its live site, https://movocco.vercel.app (the placeholder button is gone). DevSquad is added as the fifth project card, in the same journey style: Rust / SQLite / MCP tags, GitHub button, and a "Local app" placeholder because it runs locally with no public site. Its preview is an illustrated SVG (`assets/projects/devsquad.svg`) since there is no public homepage to screenshot. The DevSquad repository was made public on 2026-12-14, so its GitHub button works for visitors. EN/FR translations cover the new card, and the project note now says five projects.
+
+## Kolchi Dyalk replaces Cassemiro (December 2026)
+
+Project 04 is now Kolchi Dyalk instead of Cassemiro: same card position and journey style, preview composed from the site hero poster (`assets/projects/kolchi-dyalk.webp`), HTML/CSS/JavaScript tags, GitHub https://github.com/ABDRRAHIM404/koulchi-dyalk and live site https://abdrrahim404.github.io/koulchi-dyalk/ (note: the repo/live URL keep the old "koulchi" spelling; the project name is Kolchi Dyalk). EN/FR translations updated; the old Cassemiro screenshot was removed.

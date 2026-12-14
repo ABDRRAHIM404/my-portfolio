@@ -128,8 +128,8 @@ const portfolioTranslations = {
     "fr": "Guide des transports pour voyageurs"
   },
   "t32": {
-    "en": "Arabic-first furniture platform",
-    "fr": "Plateforme de mobilier en arabe"
+    "en": "All-in-one local platform for Belfaa",
+    "fr": "Plateforme locale tout-en-un pour Belfaa"
   },
   "t33": {
     "en": "Currently building · Featured",
@@ -144,8 +144,8 @@ const portfolioTranslations = {
     "fr": "Transport · En développement"
   },
   "t36": {
-    "en": "Construction & renovations · Brazil",
-    "fr": "Construction et rénovation · Brésil"
+    "en": "Local platform · Belfaa",
+    "fr": "Plateforme locale · Belfaa"
   },
   "t37": {
     "en": "A Moroccan digital child health booklet for clinicians and families, with vaccination records, appointments, growth tracking, and secure access.",
@@ -160,8 +160,8 @@ const portfolioTranslations = {
     "fr": "Un guide des transports au Maroc pour mieux comprendre les itinéraires, les tarifs, les correspondances et les différents moyens de déplacement."
   },
   "t40": {
-    "en": "A Portuguese-language construction and renovation website with services, project showcases, customer testimonials, and a quotation request flow.",
-    "fr": "Un site de construction et rénovation en portugais, avec présentation des services, réalisations, témoignages clients et demandes de devis."
+    "en": "An all-in-one local platform for Belfaa — local market, crafts, opportunities and events, transport, and citizen voice — built with a team of five, where I lead the project.",
+    "fr": "Une plateforme locale tout-en-un pour Belfaa — souk local, artisanat, opportunités et événements, transport et voix citoyenne — construite en équipe de cinq, dont je suis le chef de projet."
   },
   "t41": {
     "en": "GitHub ↗",
