@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1356" height="649" viewBox="0 0 1356 649" role="img" aria-label="DevSquad interface preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241b4d"/>
+      <stop offset=".55" stop-color="#141126"/>
+      <stop offset="1" stop-color="#0b0d18"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9d7bff"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1356" height="649" fill="url(#bg)"/>
+  <circle cx="1180" cy="60" r="230" fill="#7c5cff" opacity=".16"/>
+  <circle cx="120" cy="620" r="200" fill="#2dd4bf" opacity=".10"/>
+
+  <!-- app window -->
+  <rect x="40" y="36" width="1276" height="577" rx="26" fill="#11121f" stroke="#ffffff2e"/>
+  <rect x="40" y="36" width="1276" height="64" rx="26" fill="#181a2c"/>
+  <rect x="40" y="74" width="1276" height="26" fill="#181a2c"/>
+  <circle cx="84" cy="68" r="9" fill="#f17e8e"/>
+  <circle cx="114" cy="68" r="9" fill="#eac46f"/>
+  <circle cx="144" cy="68" r="9" fill="#8cd3ae"/>
+  <text x="190" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f2f0ff">DevSquad</text>
+  <rect x="1060" y="50" width="216" height="36" rx="18" fill="#ffffff14" stroke="#ffffff2e"/>
+  <text x="1168" y="75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#b9b4d6">local · no cloud</text>
+
+  <!-- sidebar -->
+  <rect x="40" y="100" width="292" height="513" fill="#141527"/>
+  <text x="72" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">movocco</text>
+  <text x="72" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="3" fill="#8f8ab0">CHANNELS</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#a7a3c4">
+    <text x="72" y="232"># rules</text>
+    <text x="72" y="282"># general</text>
+    <text x="72" y="332"># ideas</text>
+  </g>
+  <rect x="56" y="356" width="260" height="52" rx="14" fill="#7c5cff33" stroke="#9d7bff66"/>
+  <text x="72" y="391" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff"># building</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#a7a3c4">
+    <text x="72" y="450"># review</text>
+    <text x="72" y="500"># decisions</text>
+  </g>
+  <circle cx="292" cy="442" r="15" fill="#9d7bff"/>
+  <text x="292" y="449" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#141126">2</text>
+
+  <!-- main chat -->
+  <text x="372" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff"># building</text>
+  <line x1="372" y1="172" x2="1000" y2="172" stroke="#ffffff1c"/>
+
+  <circle cx="404" cy="226" r="27" fill="#8b5cf6"/>
+  <text x="404" y="237" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">A</text>
+  <text x="448" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#c4b5fd">Astro</text>
+  <text x="448" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#d8d5ea">Map is live, stops loaded. Verifying now.</text>
+
+  <circle cx="404" cy="322" r="27" fill="#14b8a6"/>
+  <text x="404" y="333" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">I</text>
+  <text x="448" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#5eead4">Instinct</text>
+  <text x="448" y="348" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#d8d5ea">Submitted for review — no invented data.</text>
+
+  <circle cx="404" cy="418" r="27" fill="#ec4899"/>
+  <text x="404" y="429" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">N</text>
+  <text x="448" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#f9a8d4">Nova</text>
+  <text x="448" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#d8d5ea">Progress matches the plan. No drift.</text>
+
+  <rect x="372" y="512" width="628" height="62" rx="31" fill="#ffffff10" stroke="#ffffff2a"/>
+  <text x="404" y="551" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#8f8ab0">Message #building…</text>
+  <circle cx="958" cy="543" r="21" fill="url(#accent)"/>
+  <path d="M950 543 h14 M958 535 l8 8 -8 8" stroke="#141126" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- right panel -->
+  <rect x="1032" y="100" width="284" height="513" fill="#141527"/>
+  <text x="1064" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="3" fill="#8f8ab0">AGENTS</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#e8e5f7">
+    <circle cx="1082" cy="196" r="17" fill="#8b5cf6"/><text x="1112" y="204">Astro</text><circle cx="1272" cy="196" r="7" fill="#8cd3ae"/>
+    <circle cx="1082" cy="248" r="17" fill="#14b8a6"/><text x="1112" y="256">Instinct</text><circle cx="1272" cy="248" r="7" fill="#8cd3ae"/>
+    <circle cx="1082" cy="300" r="17" fill="#ec4899"/><text x="1112" y="308">Nova</text><circle cx="1272" cy="300" r="7" fill="#eac46f"/>
+  </g>
+  <text x="1064" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="3" fill="#8f8ab0">TASKS</text>
+  <rect x="1064" y="392" width="220" height="104" rx="16" fill="#ffffff0d" stroke="#ffffff24"/>
+  <text x="1084" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Task #5</text>
+  <text x="1084" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#a7a3c4">Alsa stops · in review</text>
+  <rect x="1064" y="516" width="220" height="58" rx="29" fill="url(#accent)"/>
+  <text x="1174" y="553" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#141126">Approve ✓</text>
+</svg>

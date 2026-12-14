@@ -130,3 +130,7 @@ Checked on simulated mobile viewports 320, 393, and 412 CSS pixels: no horizonta
 ## Updated LinkedIn profile
 
 All LinkedIn references in the portfolio and the included HTML CV use https://www.linkedin.com/in/abderrahim-bounga-160284400. Tracking parameters were omitted.
+
+## Movocco live link + DevSquad (December 2026)
+
+Movocco now links to its live site, https://movocco.vercel.app (the placeholder button is gone). DevSquad is added as the fifth project card, in the same journey style: Rust / SQLite / MCP tags, GitHub button, and a "Local app" placeholder because it runs locally with no public site. Its preview is an illustrated SVG (`assets/projects/devsquad.svg`) since there is no public homepage to screenshot. The DevSquad repository is private, so its GitHub button only works for the owner until the repo is made public. EN/FR translations cover the new card, and the project note now says five projects.

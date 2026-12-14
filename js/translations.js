@@ -196,8 +196,8 @@ const portfolioTranslations = {
     "fr": "Voir le site ↗"
   },
   "t49": {
-    "en": "Four projects, four different challenges. Open the source code or explore the live sites.",
-    "fr": "Quatre projets, quatre défis différents. Découvrez le code source ou consultez les sites en ligne."
+    "en": "Five projects, five different challenges. Open the source code or explore the live sites.",
+    "fr": "Cinq projets, cinq défis différents. Découvrez le code source ou consultez les sites en ligne."
   },
   "t50": {
     "en": "// A little about me",
@@ -404,7 +404,11 @@ const portfolioTranslations = {
 };
 
 portfolioTranslations.journeyHint = {en:"Follow the glowing path as you scroll through my projects.",fr:"Suivez la ligne lumineuse au fil de mes projets."};
-portfolioTranslations.journeyNote = {en:"Real homepage screenshots from the four projects. Open the repositories or visit the available websites.",fr:"Captures réelles des pages d’accueil des quatre projets. Consultez leur code source ou les sites disponibles."};
+portfolioTranslations.journeyNote = {en:"Project previews from my five projects. Open the repositories or visit the available websites.",fr:"Aperçus de mes cinq projets. Consultez leur code source ou les sites disponibles."};
+portfolioTranslations.devsquadType = {en:"AI agents · Local-first",fr:"Agents IA · 100 % local"};
+portfolioTranslations.devsquadDesc = {en:"A local-first app where I work with my AI agents on real projects — Discord-style channels per project, tasks with review, and MCP connections, all in one small Rust binary with no cloud and no monthly cost.",fr:"Une application locale où je travaille avec mes agents IA sur de vrais projets : des salons façon Discord par projet, des tâches avec relecture et des connexions MCP, le tout dans un petit binaire Rust, sans cloud ni coût mensuel."};
+portfolioTranslations.devsquadGithub = {en:"GitHub ↗",fr:"GitHub ↗"};
+portfolioTranslations.devsquadLocal = {en:"Local app ↗",fr:"App locale ↗"};
 
 portfolioTranslations.contactWhatsApp = {en:'WhatsApp',fr:'WhatsApp'};
 portfolioTranslations.contactCall = {en:'Call me',fr:'M’appeler'};
