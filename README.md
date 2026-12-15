@@ -142,3 +142,7 @@ Project 04 is now Kolchi Dyalk instead of Cassemiro: same card position and jour
 ## Curtain auto-open (December 2026)
 
 The opening curtain now plays by itself on load (initials unfold into the full name, short hold, doors open, ~3.3s) — no scrolling needed. Scrolling, swiping or pressing a key during the intro skips it; once open it never re-traps the visitor. The footer "Back to top" still closes the curtain, which then reopens automatically. Helper text changed from "SCROLL TO REVEAL" to "OPENING…" (EN/FR) and the mouse icon was removed. Reduced-motion visitors still skip the curtain entirely.
+
+## "Let's talk" button fix (December 2026)
+
+The nav pill had no side padding on desktop: `.nav a[data-section-link]{padding:10px 0}` outranked the `.nav-contact` padding rule, so the text touched the border. The nav-contact rules now use the stronger `.nav a.nav-contact[data-section-link]` selector (10px/18px, 8px/14px under 1050px). Stylesheet version bumped to `?v=lets-talk-1`.
