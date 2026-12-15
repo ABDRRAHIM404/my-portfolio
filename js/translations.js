@@ -400,7 +400,7 @@ const portfolioTranslations = {
     "fr": "CV ↗"
   },
   "curtainIntro": {"en":"WELCOME TO MY WORLD","fr":"BIENVENUE DANS MON UNIVERS"},
-  "curtainScroll": {"en":"SCROLL TO REVEAL","fr":"FAITES DÉFILER POUR DÉVOILER"}
+  "curtainScroll": {"en":"OPENING…","fr":"OUVERTURE…"}
 };
 
 portfolioTranslations.journeyHint = {en:"Follow the glowing path as you scroll through my projects.",fr:"Suivez la ligne lumineuse au fil de mes projets."};

@@ -1,4 +1,5 @@
-// Smooth, scroll-controlled curtain with no document movement during the intro.
+// Cinematic curtain that opens by itself — no scrolling needed. Any scroll,
+// swipe or key press during the intro simply skips to the open state.
 (() => {
   const curtain = document.getElementById('openingCurtain');
   if (!curtain) return;
@@ -25,11 +26,11 @@
   const mobileScreen = window.matchMedia('(max-width: 640px)');
   let target = 0;
   let displayed = 0;
-  let ticking = false;
   let opened = false;
   let touchY = null;
   let returning = false;
-  const travel = () => Math.max(1000, window.innerHeight * 1.65);
+  let autoTimer = null;
+  let autoRaf = null;
   const site = document.getElementById('portfolioSite');
   // Dynamic browser chrome can change 100dvh while a return animation runs.
   // Pin the cover to the *largest* layout viewport height rather than a transient visual viewport.
@@ -81,33 +82,44 @@
     curtain.style.pointerEvents = 'none';
     opened = true;
   }
-  function frame() {
-    ticking = false;
-    displayed += (target - displayed) * 0.16;
-    if (Math.abs(target - displayed) < 0.001) displayed = target;
-    paint(displayed);
-    if (displayed >= 1 && target === 1) { unlock(); return; }
-    if (displayed !== target) schedule();
+  function cancelAuto() {
+    if (autoTimer !== null) { clearTimeout(autoTimer); autoTimer = null; }
+    if (autoRaf !== null) { cancelAnimationFrame(autoRaf); autoRaf = null; }
   }
-  function schedule() {
-    if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+  function finishOpen() {
+    cancelAuto();
+    target = displayed = 1;
+    paint(1);
+    unlock();
   }
-  function step(delta) {
-    // Large mouse-wheel bursts should not skip the name reveal in a single event.
-    const limited = Math.max(-145, Math.min(145, delta));
-    target = clamp(target + limited / travel());
-    if (!opened) schedule();
+  // Play the same three phases by itself: initials unfold into the full
+  // name, a short hold, then the doors open. ~3.3s total, then unlocked.
+  function autoOpen(delay = 700) {
+    cancelAuto();
+    if (reduce.matches) { finishOpen(); return; }
+    autoTimer = setTimeout(() => {
+      autoTimer = null;
+      const from = displayed;
+      const duration = 2600 * (1 - from);
+      let start = null;
+      const ease = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+      function autoFrame(now) {
+        if (start === null) start = now;
+        const p = duration > 0 ? clamp((now - start) / duration) : 1;
+        target = displayed = from + (1 - from) * ease(p);
+        paint(displayed);
+        if (p < 1) autoRaf = requestAnimationFrame(autoFrame);
+        else { autoRaf = null; finishOpen(); }
+      }
+      autoRaf = requestAnimationFrame(autoFrame);
+    }, delay);
   }
+  // Scrolling, swiping or pressing a key during the intro skips it.
+  // Once open, the curtain never traps the visitor again.
   function onWheel(e) {
     if (returning) { e.preventDefault(); return; }
     if (reduce.matches || (e.ctrlKey && e.deltaY)) return;
-    if (opened && window.scrollY <= 1 && e.deltaY < 0) {
-      target = 1; displayed = 1; lock();
-    }
-    if (!opened) {
-      e.preventDefault();
-      step(e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * window.innerHeight : e.deltaY);
-    }
+    if (!opened) { e.preventDefault(); if (e.deltaY > 0) finishOpen(); }
   }
   function onTouchStart(e) { touchY = e.touches[0]?.clientY ?? null; }
   function onTouchMove(e) {
@@ -115,22 +127,19 @@
     if (touchY === null || reduce.matches) return;
     const y = e.touches[0]?.clientY;
     if (y == null) return;
-    const delta = (touchY - y) * (mobileScreen.matches ? 3.4 : 1.4);
+    const delta = touchY - y;
     touchY = y;
-    if (opened && window.scrollY <= 1 && delta < 0) { target = 1; displayed = 1; lock(); }
-    if (!opened) { e.preventDefault(); step(delta); }
+    if (!opened) { e.preventDefault(); if (delta > 0) finishOpen(); }
   }
   function onKey(e) {
     if (returning) { if (['ArrowDown','ArrowUp','PageDown','PageUp',' ','Home','End'].includes(e.key)) e.preventDefault(); return; }
     if (reduce.matches) return;
-    const amount = ({ ArrowDown: 100, ArrowUp: -100, PageDown: 300, PageUp: -300, ' ': e.shiftKey ? -300 : 300 })[e.key];
-    if (amount === undefined) return;
-    if (opened && window.scrollY <= 1 && amount < 0) { target = 1; displayed = 1; lock(); }
-    if (!opened) { e.preventDefault(); step(amount); }
+    if (!['ArrowDown','PageDown',' ','End'].includes(e.key)) return;
+    if (!opened) { e.preventDefault(); finishOpen(); }
   }
   function onMotionChange() {
-    if (reduce.matches) { target = displayed = 1; paint(1); unlock(); }
-    else if (window.scrollY <= 1) { target = displayed = 0; paint(0); lock(); }
+    if (reduce.matches) { finishOpen(); }
+    else if (window.scrollY <= 1 && !opened) { target = displayed = 0; paint(0); lock(); autoOpen(); }
   }
   window.addEventListener('wheel', onWheel, { passive: false });
   window.addEventListener('touchstart', onTouchStart, { passive: true });
@@ -211,6 +220,8 @@
           paint(0);
           jumpToTop();
           restoreBehavior();
+          // Closed for the replay — now open again by itself.
+          autoOpen(900);
         }
       }
       requestAnimationFrame(closeFrame);
@@ -230,11 +241,11 @@
   });
   // Restore native navigation when following an internal section link.
   document.querySelectorAll('a[href^="#"]:not([data-scroll-curtain])').forEach(a => a.addEventListener('click', () => {
-    target = displayed = 1; paint(1); unlock();
+    finishOpen();
   }));
   if (reduce.matches || window.scrollY > 1 || window.location.hash) {
     target = displayed = 1; paint(1); unlock();
   } else {
-    paint(0); lock();
+    paint(0); lock(); autoOpen();
   }
 })();

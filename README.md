@@ -138,3 +138,7 @@ Movocco now links to its live site, https://movocco.vercel.app (the placeholder 
 ## Kolchi Dyalk replaces Cassemiro (December 2026)
 
 Project 04 is now Kolchi Dyalk instead of Cassemiro: same card position and journey style, preview composed from the site hero poster (`assets/projects/kolchi-dyalk.webp`), HTML/CSS/JavaScript tags, GitHub https://github.com/ABDRRAHIM404/koulchi-dyalk and live site https://abdrrahim404.github.io/koulchi-dyalk/ (note: the repo/live URL keep the old "koulchi" spelling; the project name is Kolchi Dyalk). EN/FR translations updated; the old Cassemiro screenshot was removed.
+
+## Curtain auto-open (December 2026)
+
+The opening curtain now plays by itself on load (initials unfold into the full name, short hold, doors open, ~3.3s) — no scrolling needed. Scrolling, swiping or pressing a key during the intro skips it; once open it never re-traps the visitor. The footer "Back to top" still closes the curtain, which then reopens automatically. Helper text changed from "SCROLL TO REVEAL" to "OPENING…" (EN/FR) and the mouse icon was removed. Reduced-motion visitors still skip the curtain entirely.
