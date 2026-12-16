@@ -146,3 +146,7 @@ The opening curtain now plays by itself on load (initials unfold into the full n
 ## "Let's talk" button fix (December 2026)
 
 The nav pill had no side padding on desktop: `.nav a[data-section-link]{padding:10px 0}` outranked the `.nav-contact` padding rule, so the text touched the border. The nav-contact rules now use the stronger `.nav a.nav-contact[data-section-link]` selector (10px/18px, 8px/14px under 1050px). Stylesheet version bumped to `?v=lets-talk-1`.
+
+## Movocco + Mon Enfant previews refreshed (December 2026)
+
+Both project preview screenshots were retaken from the live homepages with their new hero designs (Movocco "Explore Morocco Your Way.", Mon Enfant "Son carnet de santé, en ligne."), cropped to 1356×649 WebP. Image URLs carry `?v=hero-20261216` so browsers do not serve the old previews from cache.
